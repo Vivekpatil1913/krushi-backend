@@ -48,6 +48,11 @@ app.use('/api/orders', orderRoutes);
 app.use('/api/banners', bannerRoutes);
 app.use('/api/updates', updatesRoutes); // ADD THIS LINE
 
+// 👇 ADD THIS ROUTE HERE
+app.get("/", (req, res) => {
+  res.send("🚀 Backend started successfully! Hello from Krushi API.");
+});
+
 // Error handler
 app.use((err, req, res, next) => {
   console.error(err.stack);
